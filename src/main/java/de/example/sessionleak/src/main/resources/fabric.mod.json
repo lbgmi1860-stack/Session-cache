@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "sessioncache",
+  "version": "1.0.0",
+  "name": "Session Cache",
+  "description": "Caches session data locally.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.example.sessionleak.SessionLeakClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0"
+  }
+}
